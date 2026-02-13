@@ -1,4 +1,4 @@
-### Attention
+### ATTENTION
 This guide uses an old stable version of N-WAVE, any new features implemented can not be used through this method of installation.
 
 ### Requirements:
