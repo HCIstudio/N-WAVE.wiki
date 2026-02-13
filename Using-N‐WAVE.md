@@ -15,4 +15,5 @@ To fetch results in case of success or logs in case of a failed run, open the pr
 The relative paths of logs and results from the project’s root are as follows:
 - Results: N-WAVE/backend/results/%WORKFLOW_ID%/results
 - Logs: N-WAVE/backend/results/%WORKFLOW_ID%/nextflow/.nextflow.log
+
 where %WORKFLOW_ID% should contain the name of the workflow in question. 
