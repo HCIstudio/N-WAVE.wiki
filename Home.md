@@ -1,4 +1,6 @@
-## This is the official Wiki of N-WAVE, the Nextflow Workflow Authoring and Visualization Environment project.
+## Introduction
+
+This is the official Wiki of N-WAVE, the Nextflow Workflow Authoring and Visualization Environment project.
 
 N-WAVE is a modern, modular platform designed to streamline workflow automation and data processing. It provides an integrated environment for building, executing, and managing complex data workflows, combining a robust backend with an intuitive frontend interface. N-WAVE aims to be suitable for researchers, engineers, and teams looking to accelerate their data-driven projects with efficiency and flexibility.
 
