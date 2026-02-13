@@ -1,3 +1,5 @@
+Attention: This guide uses an old stable version of N-WAVE, any new features implemented can not be used through this method of installation.
+
 ### Requirements:
 The following components are required for installation:
 - MongoDB v5 or higher (you may download it [here](https://www.mongodb.com/try/download/community))
