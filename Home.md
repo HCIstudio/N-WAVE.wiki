@@ -2,6 +2,11 @@
 
 N-WAVE is a modern, modular platform designed to streamline workflow automation and data processing. It provides an integrated environment for building, executing, and managing complex data workflows, combining a robust backend with an intuitive frontend interface. N-WAVE aims to be suitable for researchers, engineers, and teams looking to accelerate their data-driven projects with efficiency and flexibility.
 
+## Preface
+This Wiki is a work in progress, if you add any functionality please add its documentation to the Wiki. 
+Downloading, installing or verifying anything mentioned in this collection of documents is a responsibility of the reader. 
+No one else can be held accountable in case of damage caused by following the wiki.
+
 ## Getting started
 To install N-WAVE please refer to one of our three installation guides.
 Each guide details a different way of installing N-WAVE with its own pros and cons.
