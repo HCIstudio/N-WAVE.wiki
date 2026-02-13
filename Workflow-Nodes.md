@@ -1,4 +1,3 @@
-### Introduction
 There are three groups of workflow nodes, each with their own set of functionalities.
 We will explain all of them in detail.
 
