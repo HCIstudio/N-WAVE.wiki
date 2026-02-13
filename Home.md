@@ -10,7 +10,7 @@ No one else can be held accountable in case of damage caused by following the wi
 ## Getting started
 To install N-WAVE please refer to one of our three installation guides.
 Each guide details a different way of installing N-WAVE with its own pros and cons.
-- Dockerized Installation (Recommended): Frontend, Backend and dependencies run in containers.
-- Shell-supported Installation: Most dependencies are installed automatically, front- and backend start together.
-- Manual Installation: Dependencies have to be installed by hand, front- and backend have to be started manually.
+- [Dockerized Installation](https://github.com/HCIstudio/N-WAVE/wiki/Dockerized-Installation) (Recommended): Frontend, Backend and dependencies run in containers.
+- [Shell-supported Installation](https://github.com/HCIstudio/N-WAVE/wiki/Manual-Installation): Most dependencies are installed automatically, front- and backend start together.
+- [Manual Installation](https://github.com/HCIstudio/N-WAVE/wiki/Manual-Installation): Dependencies have to be installed by hand, front- and backend have to be started manually.
 
