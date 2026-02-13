@@ -1,0 +1,18 @@
+This guide assumes that N-WAVE is currently running on your system.
+
+## Accessing N-WAVE
+To access N-WAVE, simply open [localhost:5173](http://localhost:5173/) where 5173 is the frontend port (If you changed the port manually through the .env file, open localhost:CUSTOM_PORT instead)
+
+## Importing A Workflow
+As of February 2026, importing a workflow is not supported.
+
+## Executing & Monitoring A Workflow
+To execute the workflow, simply click the green button in the bottom bar.
+An execution panel will appear and provide information on the status of the workflow run, detailing the status of each workflow node and the overall progress.
+
+## Retrieving Workflow Results & Logs
+To fetch results in case of success or logs in case of a failed run, open the project’s root directory in a file explorer. 
+The relative paths of logs and results from the project’s root are as follows:
+- Results: N-WAVE/backend/results/%WORKFLOW_ID%/results
+- Logs: N-WAVE/backend/results/%WORKFLOW_ID%/nextflow/.nextflow.log
+where %WORKFLOW_ID% should contain the name of the workflow in question. 
