@@ -15,7 +15,7 @@ Installed nodes will appear in the node list and persist across N-Wave restarts.
 ## An Example Of A Module
 [aardvark_compare](https://nf-co.re/modules/aardvark_compare/) is "A tool to evaluate variant calling performance by comparing a query VCF against a truth VCF". Its node representation in N-Wave looks like this:
 
-<img width="1365" height="600" alt="grafik" src="https://github.com/user-attachments/assets/d6ed9a06-6742-48fa-bfe3-f6743bbb0ca7" />
+<img width="1365" height="550" alt="grafik" src="https://github.com/user-attachments/assets/d6ed9a06-6742-48fa-bfe3-f6743bbb0ca7" />
 
 Inputs and outputs are inferred from the module's metadata. As nf-core does not properly pass settings, nf-core modules can only be configured by adding config flags in the **Extra arguments **section of the settings panel. Hints at what settings might be available are listed below that settings section in **Argument references**.
 
